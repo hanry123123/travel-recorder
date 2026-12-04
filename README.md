@@ -4,10 +4,10 @@
 
 ## 下载与安装
 
-- **iPhone**（iOS 14+）：用 TrollStore 覆盖安装 [旅迹 1.7.6 IPA](https://github.com/hanry123123/travel-recorder/releases/download/v1.7.6/TravelRecorder-1.7.6.ipa)。
+- **iPhone**（iOS 14+）：用 TrollStore 覆盖安装 [旅迹 1.7.7 IPA](https://github.com/hanry123123/travel-recorder/releases/download/v1.7.7/TravelRecorder-1.7.7.ipa)。
 - **Android**（8.0+）：下载 [旅迹 1.4.1 APK](https://github.com/hanry123123/travel-recorder/releases/download/v1.4.1/TravelRecorder-1.4.1.apk)。
 
-**旧版 iPhone 用户升级前请检查相册。** 新版会清理旅迹内的旧照片副本，包括仅存在于旅迹中的副本。请先另存重要照片，再覆盖安装以保留路线和日记。详见 [1.7.6 版本说明](docs/RELEASE-1.7.6.md)。
+**旧版 iPhone 用户升级前请检查相册。** 新版会清理旅迹内的旧照片副本，包括仅存在于旅迹中的副本。请先另存重要照片，再覆盖安装以保留路线和日记。详见 [1.7.7 版本说明](docs/RELEASE-1.7.7.md)。
 
 ## 功能
 
@@ -50,6 +50,6 @@ APK生成到 `android/build/`。首次构建会在用户目录的独立签名目
 
 ## 验证与声明
 
-验证范围见 [iOS 1.7.6](docs/RELEASE-1.7.6.md) 和 [iOS／Android 1.4.1](docs/RELEASE-1.4.1.md)。
+验证范围见 [iOS 1.7.6](docs/RELEASE-1.7.7.md) 和 [iOS／Android 1.4.1](docs/RELEASE-1.4.1.md)。
 
 第三方声明见 [THIRD-PARTY.md](docs/THIRD-PARTY.md) 和 [Android地图声明](android/assets/ThirdPartyNotices.txt)。
